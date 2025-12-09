@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estúdio Serenidade</title>
+    <link rel="stylesheet" href="./css/Style.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="topo">
+    <div class="logo-area">
+        <img src="./img/logo.png" alt="Logo Estúdio Serenidade" class="logo">
+        <h1>Serenidade</h1>
+    </div>
+
+    <button class="menu-toggle">☰</button>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Modalidades</a></li>
+            <li><a href="#">Horários</a></li>
+            <li><a href="#">Aula Experimental</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section class="formulario">
+    <h2 class="section-title">Aula Experimental</h2>
+
+    <form>
+        <label>
+            Nome Completo:
+            <input type="text" required>
+        </label>
+
+        <label>
+            E-mail:
+            <input type="email" required>
+        </label>
+
+        <label>
+            Telefone:
+            <input type="tel" required>
+        </label>
+
+        <fieldset>
+            <legend>Melhor dia(s):</legend>
+            <div class="grid-options">
+                <label><input type="checkbox"> Seg</label>
+                <label><input type="checkbox"> Ter</label>
+                <label><input type="checkbox"> Qua</label>
+                <label><input type="checkbox"> Qui</label>
+                <label><input type="checkbox"> Sex</label>
+                <label><input type="checkbox"> Sáb</label>
+                <label><input type="checkbox"> Dom</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Período:</legend>
+            <div class="grid-options">
+                <label><input type="checkbox"> Manhã</label>
+                <label><input type="checkbox"> Tarde</label>
+                <label><input type="checkbox"> Noite</label>
+            </div>
+        </fieldset>
+
+        <label>
+            Observações:
+            <textarea rows="4"></textarea>
+        </label>
+    </form>
+</section>
+
+<section class="horarios">
+    <h2>Nossos Horários de Aulas</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Seg</th>
+                    <th>Ter</th>
+                    <th>Qua</th>
+                    <th>Qui</th>
+                    <th>Sex</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>8:00</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td></tr>
+                <tr><td>9:00</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td></tr>
+                <tr><td>10:00</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td></tr>
+                <tr><td>11:00</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td></tr>
+                <tr><td>12:00</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td><td>Yoga</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <button class="enviar">Enviar</button>
+</section>
+
+</main>
+
+<footer class="rodape">
+    <p><strong>Estúdio Serenidade</strong></p>
+    <p>Rua da Tranquilidade, 123 – Salvador/BA</p>
+    <p>(14) 99765-4312</p>
+
+    <div class="social">
+        <span>🌐</span>
+        <span>📘</span>
+        <span>🐦</span>
+        <span>📸</span>
+        <span>📌</span>
+    </div>
+</footer>
+
+<script>
+document.querySelector(".menu-toggle").addEventListener("click", () => {
+    document.querySelector(".menu").classList.toggle("ativo");
+});
+</script>
+
+</body>
+</html>
